@@ -16,3 +16,7 @@ This is important to me because I love visiting my childhood state to hang out w
 Pennsylvania is alright but it has its downfalls. There were many dangerous experiences I witness during my time in Philadelphia. During my years in high school,there were some incidents at my school. we had a few actual lock downs because some students bring weapons to the school or there were students from another school who had weapons. 2 students were killed at my school during my high school year. Also, there were many conflicts between my school and another school.
 
 > In The Years 1960 to 1995, The total number of reports for all types of violence in Pennsylvania Increases From 10,000 reports to almost 60,000 reports. And in the years 1996 to 2019, the total number of reports for all types of violence decreased from about 50,000 reports to 40,000 reports.
+
+To be honest, i'm not surprised that the amount of reports for violence based crimes is high. With the amount of nonsense and crazy people in Pennsylvania, I shouldn't expect the amount of reports to be low. Also, it's sometimes someone getting hurt, someone hurting another person, or someone getting killed. Also, security/school security is bad, sometimes they hardly go through the bags to see if there is anything dangerous inside. And considering that there are conflicts between my and another school, it gets dangerous.
+
+## Violence Based Crimes In Pennsylvania
