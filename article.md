@@ -1,5 +1,14 @@
 # Statewide Violence In The United States
-> In the United States, from 1960 to 2019, there were massive reports of violent based crimes from different states. These violent crimes refers to assault, murder, rape, and robbery. Some states from earlier years have more reports on violent crimes, while some states from modern years have less reports on violent crimes. This is important to me because I want to live in a world without innocent people getting hurt by dangerous criminals. I've been living in the United States my whole life, but I don't usually think about what's going on in other parts of the United States unless i'm watching the news. And I certainly don't think about the violence that happens in the United States.
+In the United States, from 1960 to 2019, there were massive reports of violent based crimes from different states. These violent crimes refers to assault, murder, rape, and robbery. Some states from earlier years have more reports on violent crimes, while some states from modern years have less reports on violent crimes.
+
+This is important to me because I want to live in a world without innocent people getting hurt by dangerous criminals. I've been living in the United States my whole life, but I don't usually think about what's going on in other parts of the United States unless i'm watching the news. And I certainly don't think about the violence that happens in the United States.
 
 ## Violence Based Crimes In New York
 ![Scatter Plot Of Violence In New York](scatterplot.png)
+New York is a great state to live in. Most of my family lived there, I lived my childhood in New York for the first 10 years of my life, then I moved to Philadelphia. But sometimes certain parts in New York can get crazy, especially at night. And I don't know what happened to the people in New York during the old times. Because I know a little bit of history, it was pretty rough.
+
+> In the years 1965 to 1990, the total number of reports for all types of violence increased from 60,000 reports to about 210,000 reports. And in the years 1991 to 2019, the amount of reports of all types of violence decreased from about 210,000 reports to 80,000 reports.
+
+This is important to me because I love visiting my childhood state to hang out with my other family. But I would hate having to constantly think of all the dangerous things that would happen in my home state. Not to mention that the city can get real wild since there are hundreds of people.
+
+## Violence Based Crimes In Pennsylvania
