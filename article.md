@@ -19,4 +19,5 @@ Pennsylvania is alright but it has its downfalls. There were many dangerous expe
 
 To be honest, i'm not surprised that the amount of reports for violence based crimes is high. With the amount of nonsense and crazy people in Pennsylvania, I shouldn't expect the amount of reports to be low. Also, it's sometimes someone getting hurt, someone hurting another person, or someone getting killed. Also, security/school security is bad, sometimes they hardly go through the bags to see if there is anything dangerous inside. And considering that there are conflicts between my and another school, it gets dangerous.
 
-## Violence Based Crimes In Pennsylvania
+## Violence Based Crimes In Georgia
+![Scatter Plot Of Violence In Georgia](scatterplot2.png)
