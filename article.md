@@ -8,7 +8,7 @@ This is important to me because I want to live in a world without innocent peopl
 
 New York is a great state to live in. Most of my family lived there, I lived my childhood in New York for the first 10 years of my life, then I moved to Philadelphia. But sometimes certain parts in New York can get crazy, especially at night. And I don't know what happened to the people in New York during the old times. Because I know a little bit of history, it was pretty rough.
 
-> In the years 1965 to 1990, the total number of reports for all types of violence in New York increased from 60,000 reports to about 210,000 reports. And in the years 1991 to 2019, the amount of reports of all types of violence decreased from about 210,000 reports to 80,000 reports. New York is another state with the highest total amount of violence based crime reports. 
+> In the years 1965 to 1990, the total number of reports for all types of violence in New York increased from 60,000 reports to about 210,000 reports. And in the years 1991 to 2019, the amount of reports of all types of violence decreased from about 210,000 reports to 80,000 reports. New York is one of the state with the highest total amount of violence based crime reports. 
 
 This is important to me because I love visiting my childhood state to hang out with my other family. But I would hate having to constantly think of all the dangerous things that would happen in my home state. Not to mention that the city can get real wild since there are hundreds of people.
 
