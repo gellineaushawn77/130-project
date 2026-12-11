@@ -28,7 +28,7 @@ Now Georgia is a beautiful state, Especially Atlanta, Georgia. I visited it only
 
 > In The Years 1960 to 1993, the total number of reports for all types of violence in Georgia increased from about 5000 reports to about 50000 reports. And in 1994 to 2019 the total amount of reports for all types of violence in Georgia decreased from about 48000 reports to about 38000 reports.
 
-This is quite surprising because I didn't think Georgia had that many reports of violence based crimes.
+This is quite surprising because I didn't think Georgia had that many reports of violence based crimes. Everywhere and everyone felt so chill, but at the same time that doesn't mean a lot of terrible stuff can happen.
 
 ## Conclusion
-In summary, I feel like people who are the cause of violence based crimes aren't being held responsible for their actions and are still out their causing more problems. as for schools, sometimes security doesn't take their Job seriously or hardly does it at all. because with this am
+In summary, I feel like people who are the cause of violence based crimes aren't being held responsible for their actions and are still out their causing more problems. as for schools, sometimes security doesn't take their Job seriously or hardly does it at all. because with this amount of violence based crimes, it could affect families, businesses, and communities as a whole. families shouldn't always have to fear what might happen to them when they leave the house. Hopefully, in the future, criminals and dangerous people get help responsible and serve the consequences of their actions so we all don't have to suffer in fearing what would happen.
